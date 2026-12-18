@@ -12,8 +12,10 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mesbahghalib/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn" /></a>
   <a href="mailto:mesbah.ghalib@gmail.com"><img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-  <a href="https://github.com/CreativeGhalib?tab=repositories"><img src="https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub repositories" /></a>
+  <a href="https://github.com/MesbahGhalib?tab=repositories"><img src="https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View my GitHub repositories" /></a>
 </p>
+
+<p align="center"><a href="https://mesbahghalib.com/"><strong>View my portfolio</strong></a> &nbsp; · &nbsp; <a href="https://mesbahghalib.com/work/">Project case studies</a></p>
 
 ## About Me
 
@@ -47,9 +49,9 @@ I am a MERN stack developer who enjoys taking a product from idea to deployment.
 
 ### WorkPilot AI — Service Marketplace with Agentic AI
 
-**[Live Demo](https://workpilot-client-mesbahghalib-3393.vercel.app/)** | **[Client Repo](https://github.com/CreativeGhalib/workpilot-client)** | **[Server Repo](https://github.com/CreativeGhalib/workpilot-server)**
+**[Live Demo](https://workpilot-client.vercel.app/)** · **[Case study](https://mesbahghalib.com/work/workpilot/)** · Private repositories
 
-<a href="https://workpilot-client-mesbahghalib-3393.vercel.app/">
+<a href="https://workpilot-client.vercel.app/">
   <img src="./assets/project-screenshots/workpilot.png" alt="WorkPilot AI service marketplace homepage" width="45%" />
 </a>
 
@@ -59,16 +61,16 @@ WorkPilot AI is a full-stack marketplace where clients discover service provider
 
 - Two Agentic AI features: a scoping/app assistant with conversation history, suggested prompts, and safe in-app navigation, plus a recommendation engine that refines from interaction feedback
 - Service discovery with search, filters, sorting, and pagination, then bookings that become tracked projects and milestones
-- Sandbox Stripe and bKash payments where the server verifies every callback before a booking counts as paid
+- Stripe test payments and a simulated bKash flow for exercising booking states
 - Dispute resolution with audited state transitions, verified one-per-booking reviews, and role-aware dashboards
 
-**Built with:** Next.js, React, TypeScript, Tailwind CSS, TanStack Query, Recharts, Node.js, Express.js, MongoDB, Mongoose, JWT, Google Sign-In, Stripe, bKash
+**Built with:** Next.js, React, TypeScript, Tailwind CSS, TanStack Query, Recharts, Node.js, Express.js, MongoDB, Mongoose, JWT, Google Sign-In, Gemini, Stripe test mode, simulated bKash
 
 ---
 
 ### LegalEase — Legal Counsel Marketplace
 
-**[Live Demo](https://legalease-sand.vercel.app/)** | **[Client Repo](https://github.com/CreativeGhalib/legalease-client)** | **[Server Repo](https://github.com/CreativeGhalib/legalease-server)**
+**[Live Demo](https://legalease-sand.vercel.app/)** | **[Client Repo](https://github.com/MesbahGhalib/legalease-client)** | **[Server Repo](https://github.com/MesbahGhalib/legalease-server)**
 
 <a href="https://legalease-sand.vercel.app/">
   <img src="./assets/project-screenshots/legalease.png" alt="LegalEase legal counsel marketplace homepage" width="45%" />
@@ -89,7 +91,7 @@ LegalEase is a full-stack marketplace where clients discover published lawyers, 
 
 ### PawAdopt — Pet Adoption Platform
 
-**[Live Demo](https://pawadopt-client.vercel.app/)** | **[Client Repo](https://github.com/CreativeGhalib/pawadopt-client)** | **[Server Repo](https://github.com/CreativeGhalib/pawadopt-server)**
+**[Live Demo](https://pawadopt-client.vercel.app/)** | **[Client Repo](https://github.com/MesbahGhalib/pawadopt-client)** | **[Server Repo](https://github.com/MesbahGhalib/pawadopt-server)**
 
 <a href="https://pawadopt-client.vercel.app/">
   <img src="./assets/project-screenshots/pawadopt.png" alt="PawAdopt pet adoption platform homepage" width="45%" />
@@ -104,41 +106,41 @@ PawAdopt connects prospective adopters with pet owners through a responsive brow
 - Listing creation and management, wishlists, and adoption request tracking
 - Owner-side request review with duplicate-request prevention and approval controls
 
-**Built with:** React, Vite, JavaScript, Tailwind CSS, HeroUI, Firebase, Axios, Node.js, Express.js, MongoDB
+**Built with:** React, Vite, JavaScript, TypeScript, Tailwind CSS, Firebase Authentication, Axios, TanStack Query, Node.js, Express.js, MongoDB
 
 ---
 
 ### QurbaniHat — Livestock Booking Marketplace
 
-**[Live Demo](https://qurbanihat-assignment-a8.vercel.app/)** | **[Source Code](https://github.com/CreativeGhalib/QurbaniHat)**
+**[Live Demo](https://qurbanihat-assignment-a8.vercel.app/)** | **[Source Code](https://github.com/MesbahGhalib/QurbaniHat)**
 
 <a href="https://qurbanihat-assignment-a8.vercel.app/">
   <img src="./assets/project-screenshots/qurbanihat.png" alt="QurbaniHat livestock booking marketplace homepage" width="45%" />
 </a>
 
-QurbaniHat is a responsive marketplace for exploring Qurbani animals, comparing listing details, and placing authenticated bookings.
+QurbaniHat is a marketplace demo for comparing livestock. The linked source uses sample listings and demonstrates a booking form.
 
 **Highlights**
 
 - Marketplace homepage, complete animal catalogue, price sorting, and detail pages
-- Authenticated booking flow with email/password and Google sign-in
+- Booking form with input validation, plus email/password and Google sign-in
 - Protected profile management and responsive layouts across device sizes
-- Full-stack Next.js architecture backed by MongoDB Atlas
+- Next.js with MongoDB for accounts and JSON for the sample catalogue
 
 **Built with:** Next.js, React, JavaScript, Tailwind CSS, DaisyUI, Better Auth, MongoDB Atlas
 
 ## Professional Background
 
-Before focusing on software development, I worked in operations, administration, and marketing. That experience strengthened the collaboration, ownership, and problem-solving skills I now bring to engineering teams.
-
-- **Executive, Marketing Operations — Jamuna Future Park:** coordinated vendors, tenants, internal teams, event support, documentation, and customer follow-ups.
-- **Manager — Dr. Dil Afroza Memorial Hospital:** managed administration, scheduling, procurement, recruitment, onboarding, vendor coordination, and daily operations.
+- **Executive, Marketing Operations** at Jamuna Future Park, Dhaka, Bangladesh (Jan 2025 – Jun 2026). I coordinated campaigns, events, vendors and tenant communication, documented workflows and supported customer follow-ups.
+- **Manager** at Dr. Dil Afroza Memorial Hospital, Saidpur, Nilphamari (Dec 2020 – Jan 2022). I managed administration, scheduling, procurement, recruitment, onboarding and vendor coordination.
+- **Marketing Intern** at Incepta Pharmaceuticals Ltd., Bangladesh (Jun 2019 – Oct 2019). I supported marketing strategy, distributor coordination, market review and campaigns.
+- **Customer Service Assistant** at O2 Arena & Chelsea Football Stadium, London, UK (Jan 2009 – Dec 2011). I handled records, customer questions and complaints at large events.
 
 ## Education
 
-- **BSc in Computer Science** — University of the People, 2026–Present
-- **BBA in Marketing, Minor in HR** — United International University, 2019
-- **Advanced Diploma in Business Management** — London East Bank College, London, 2010
+- **Master of Professional Management Information Systems (MPMIS)** at the University of Dhaka, in progress
+- **Bachelor of Business Administration** at United International University, major in Marketing and minor in HR, 2019
+- **Advanced Diploma in Business Management** at London East Bank College, London, 2010
 
 ## Let's Connect
 
@@ -149,7 +151,7 @@ I am always interested in discussing web development, product ideas, and opportu
   &nbsp;&bull;&nbsp;
   <a href="https://www.linkedin.com/in/mesbahghalib/"><strong>LinkedIn</strong></a>
   &nbsp;&bull;&nbsp;
-  <a href="https://github.com/CreativeGhalib?tab=repositories"><strong>GitHub Projects</strong></a>
+  <a href="https://github.com/MesbahGhalib?tab=repositories"><strong>GitHub Projects</strong></a>
 </p>
 
 <p align="center">
